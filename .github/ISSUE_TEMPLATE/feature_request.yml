@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to Campus Transit.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to be solved
+      description: What difficulty are shuttle users or operators facing?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the feature you suggest.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative solutions
+      description: What other approaches have you considered?
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected benefits or impact
+      description: Explain how this would help students or universities.
+    validations:
+      required: true
