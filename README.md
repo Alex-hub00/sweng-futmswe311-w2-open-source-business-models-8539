@@ -57,4 +57,4 @@ Objective: Structure a community-ready repository and formulate a sustainable mo
 
 ---
 
-*SWENG LAB · Software Engineering Laboratory*
+_SWENG LAB · Software Engineering Laboratory_
